@@ -1,0 +1,51 @@
+/* 1. Variáveis Globais de Cores */
+:root {
+    /* Cores Principais do Dashboard */
+    --primary-header: #82C8D8;    /* Azul claro do cabeçalho */
+    --primary-dark: #00566B;      /* Tom petróleo para títulos e ícones */
+    --primary-red: #C5221F;       /* Vermelho do detalhe do logo IPSEMG */
+    
+    /* Neutros e Fundos */
+    --bg-main: #F4FAF8;           /* Fundo da página bem claro/suave */
+    --bg-card: #FFFFFF;           /* Fundo dos botões e cards */
+    --border-color: #A4C6CD;      /* Borda suave dos cards e input */
+    
+    /* Textos */
+    --text-primary: #003340;     /* Texto principal dos títulos */
+    --text-muted: #667085;       /* Texto secundário/placeholders */
+}
+
+/* 2. Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 3. Botão Reutilizável */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-dark);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #004354; /* Tom petróleo um pouco mais escuro para o hover */
+}
